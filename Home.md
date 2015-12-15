@@ -1,6 +1,6 @@
 Welcome to the oss_foundations wiki!
-CARL SYLVESTER
-2016 Q1
+- CARL SYLVESTER
+- 2016 Q1
 
 1.  OSS Linux Admin Training for Windows Folks!!
 => Linux Academy or LPI
